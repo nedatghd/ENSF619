@@ -199,9 +199,3 @@ Scored **Yes 1 / Partial 0.5 / No 0** (max 8); reported only, never used to excl
 | 25 | Support / funding | Declarations |
 | 26 | Competing interests | Declarations |
 | 27 | Availability of data, code, materials | Data Availability / replication package |
-
----
-
-## 10. Data availability
-
-The full search log, screening decisions, complete extraction table, per-item QA scores, and PRISMA checklist are released as a replication package (OSF or GitHub); a link is included in the paper. Narrative synthesis only; no meta-analysis (heterogeneous metrics).
