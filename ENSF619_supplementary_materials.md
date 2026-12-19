@@ -1,7 +1,7 @@
 # Supplementary Materials — "Fair on the Benchmark, Fragile Beyond It: A Rapid Review of Debiased Vision-Language Models for Image-Text Retrieval"
 
 Neda Taghinezhad and Ronnie de Souza Santos · ENSF 619, University of Calgary
-Reporting standards: **PRISMA 2020** + **SEGRESS**. Protocol fixed 2026-12-13; search run 2026-12-13.
+Reporting standards: **PRISMA 2020** + **SEGRESS**. 
 
 This single file summarizes the review's **protocol, search query, screening, PRISMA flow, data-extraction table, quality scores, certainty of evidence, and a PRISMA 2020 checklist**. It is a condensed companion to the paper; the full logs live in the replication package.
 
