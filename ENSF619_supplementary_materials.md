@@ -19,20 +19,19 @@ This single file summarizes the review's **protocol, search query, screening, PR
 - **RQ4 — Test conditions:** clean, distribution shift, intersectional, imbalanced database, side effects, adversarial; plus stated limitations.
 - **RQ5 — Gaps and future directions.**
 
-**Evaluation-protocol categories (clarifies E2).**
+**Evaluation-protocol categories .**
 - **A — Top-k retrieval fairness:** fairness of the top-k images for a neutral query (MaxSkew@k, NDKL, Bias@K, AbsBias@K, normalized entropy, MPR), including neutral-prompt skew on face datasets.
 - **B — Threshold (range) retrieval fairness:** fairness of all images whose similarity to a neutral prompt passes a threshold (CABIN; DeAR reports A and B).
 Results are synthesized **within** each category and never compared across them.
 
 ---
 
-## 2. Eligibility criteria
-
+2. Eligibility criteria
 **Inclusion**
-- **I1** Proposes/evaluates a social-debiasing approach for a pretrained VLM **and** reports a quantitative image-text retrieval fairness result (≥ text-to-image) for the debiased model.
-- **I2** ≥1 group-wise fairness result across ≥2 groups of a named sensitive attribute.
-- **I4** English · **I5** Peer-reviewed, 2021–search date.
-- **I6** Venue: CORE A*/A conference or Scimago Q1 journal. *Exception:* a below-cut-off paper found by snowballing with ≥50 OpenAlex citations is included (labelled "I6-exception").
+I1 Proposes/evaluates a social-debiasing approach for a pretrained VLM and reports a quantitative image-text retrieval fairness result (≥ text-to-image) for the debiased model.
+I2 ≥1 group-wise fairness result across ≥2 groups of a named sensitive attribute.
+I3 Written in English. · I4 Peer-reviewed. · I5 Published from 2021 to the search date.
+I6 Venue: CORE A*/A conference or Scimago Q1 journal. Exception: a below-cut-off paper found by snowballing with ≥50 OpenAlex citations is included (labelled "I6-exception").
 
 **Exclusion**
 - **E1** Non-social bias only · **E2** No retrieval fairness evaluation (classification/generation/captioning/VQA only) · **E3** Surveys/reviews · **E4** Preprints/workshops/grey literature/data deposits · **E5** Duplicates · **E6** Medical domain · **E7** Socio-economic/geographic bias only · **E8** Chat-style VLMs.
