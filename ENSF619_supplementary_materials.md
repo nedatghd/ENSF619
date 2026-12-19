@@ -79,7 +79,7 @@ AND ( gender OR race OR racial OR "skin tone" OR "skin tones" OR ethnic*
 ## 5. PRISMA 2020 flow
 
 **Identification (databases & registers)**
-- Records identified: OpenAlex 497 + manual 101 = **598**.
+- Records identified: OpenAlex website 497 + database search by name 101 = **598**.
 - Removed before screening: duplicate records **101**; non-peer-reviewed / out-of-scope **313**.
 
 **Screening (databases)**
